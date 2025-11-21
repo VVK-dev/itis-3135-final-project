@@ -1,0 +1,77 @@
+
+.logInPage{
+
+    margin-top: 30vh;
+    margin-bottom: 30vh;
+
+    background-color: var(--clrsecondary);
+    color: whitesmoke;
+
+    padding: 1rem;
+    margin-bottom: 1rem;
+
+    border: 0.15rem var(--clrneutral30) solid;
+    border-radius: 0.6rem;
+
+}
+
+
+.heading{
+
+    font-size: xx-large;
+    margin: 0rem 1rem 1rem 1rem;
+
+    white-space: nowrap;
+    overflow: hidden;
+
+}
+
+.logInForm{
+
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+
+    border: 0.15rem var(--clrneutral30) solid;
+    border-radius: 0.6rem;
+
+}
+
+.logInField{
+
+    display: flex;
+    justify-content: space-between;
+
+    padding: 1rem;
+
+}
+
+.logInEntry{
+
+    border: 0.1rem var(--clrneutral30) solid;
+    border-radius: 0.3rem;
+
+}
+
+.logInSubmitButton{
+
+    margin-top: 1rem;
+
+    background-color: transparent;
+    color: var(--clrneutral);
+
+    border-width: 0.1rem;
+    border-radius: 0.69rem;
+    border-color: var(--clrneutral30);
+    border-style: solid;
+
+    font-weight: 360;
+
+}
+
+.logInSubmitButton:hover{
+
+    border-color: var(--clraccent);
+    background-color: var(--clrneutral30);
+
+}

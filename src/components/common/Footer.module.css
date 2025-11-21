@@ -1,0 +1,21 @@
+.footer{
+
+    width: 100%;
+
+    position: fixed;
+    bottom: 0px;
+    left: 0px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    border: 0.15rem var(--clrprimary) solid;
+    border-radius: 0.6rem;
+    background: linear-gradient(90deg, var(--clrsecondary), var(--clrtertiary));
+    color: whitesmoke;
+
+    font-weight: 360;
+    
+}

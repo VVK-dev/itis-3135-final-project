@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+.postsPage{
+    
+    margin-top: 21vh;
+    margin-bottom: 10vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.postList{
+
+    list-style: none;
+
+}
+
+.post{
+
+    margin: 2.1rem 1rem;
+    text-align: center;
+    width: 100%;
+    padding: 0.5rem 3rem;
+
+    font-weight: 300;
+
+    border-width: 0.01rem 0.24rem;
+    border-radius: 0.6rem;
+    border-color: var(--clraccent);
+    border-style: solid;
+
+}
+
+.post:hover{
+
+    background-color: var(--clrneutral30);
+    border-color: var(--clraccent);
+    font-weight: 600;
+}
+
+@media screen and (max-width: 900px){
+
+    .postsPage{
+
+        margin-top: 14vh;
+
+    }
+
+    .post{
+
+        margin-left: 0rem;
+        margin-right: 0rem;   
+
+    }
+
+}

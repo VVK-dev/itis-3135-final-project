@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+.heading{
+
+    margin-top: 30vh;
+
+    justify-content: center;
+    text-align: center;    
+
+}
+
+.headingHero{    
+
+    font-size: 4.5rem;
+    font-weight: 100;        
+    color: var(--clrtertiary);
+    
+}
+
+.headingSummary{
+
+    margin-top: 18vh;
+    font-size: 1.2rem;
+    font-weight: 300;
+
+    color: var(--clrsecondary);
+
+}
+
+.headingLink{
+
+    padding-bottom: 0.15rem;
+
+    border-width: 0 0 0.18rem 0; 
+    border-color: var(--clraccent);
+    border-style: solid;
+    border-radius: 0.6rem;
+
+    white-space: nowrap;
+    overflow: hidden;
+
+}
+
+.headingLink:hover{
+
+    color: var(--clraccent);
+
+}
+
+@media screen and (max-width: 900px){
+
+    .heading{
+
+        margin-top: 24vh;
+
+    }
+
+    .headingSummary{
+
+        margin-top: 15vh;
+        
+    }
+
+}
